@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="110" viewBox="0 0 650 110">
+<rect x="8" y="10" width="88" height="88" rx="24" fill="#111827"/>
+<path d="M20 60 L30 42 L43 34 L66 34 L80 44 L86 60 H78 C76 72 65 78 55 72 C49 78 37 76 34 66 H20Z" fill="#fff"/>
+<circle cx="38" cy="62" r="7" fill="#111827"/><circle cx="69" cy="62" r="7" fill="#111827"/>
+<text x="118" y="60" font-family="Arial" font-size="40" font-weight="700" fill="#111827">policaren</text>
+<text x="120" y="86" font-family="Arial" font-size="15" font-weight="700" letter-spacing="6" fill="#6b7280">AUTO</text>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://policaren.github.io/sitemap.xml

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="policaren Auto - modern automotive company focused on new and pre-owned vehicles, SUVs, trucks, cars, test drives, trade-in information and financing guidance.">
+<title>policaren Auto</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">New Vehicles · Pre-Owned · SUVs · Trucks · Test Drives · Trade-In</div>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand"><img src="assets/logo.svg" alt="policaren Auto"></a>
+    <nav>
+      <a href="#inventory">Inventory</a>
+      <a href="#services">Services</a>
+      <a href="#finance">Finance</a>
+      <a href="#tradein">Trade-In</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="navbtn" href="#contact">Request Test Drive</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">MODERN AUTOMOTIVE EXPERIENCE</span>
+      <h1>Clean inventory. Clear information. Confident decisions.</h1>
+      <p>policaren Auto presents new and pre-owned vehicles, SUVs, trucks, sedans, hybrids and EVs in a professional white automotive experience built around clarity.</p>
+      <div class="actions">
+        <a href="#inventory" class="btn primary">Browse Inventory</a>
+        <a href="#contact" class="btn secondary">Request Test Drive</a>
+      </div>
+      <div class="mini"><span>New Vehicles</span><span>Pre-Owned</span><span>Trade-In</span><span>Financing Guidance</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-car">
+        <div class="glass"></div>
+        <div class="wheel w1"></div><div class="wheel w2"></div>
+      </div>
+      <div class="hero-stat"><small>FEATURED DEMO</small><strong>Summit X7</strong><span>$41,900*</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="strip"><div class="container strip-grid"><span>SEDANS</span><span>SUVs</span><span>TRUCKS</span><span>HYBRIDS</span><span>ELECTRIC</span></div></section>
+
+<section class="section" id="inventory">
+<div class="container">
+  <div class="section-head">
+    <div><span class="eyebrow">DEMO INVENTORY</span><h2>Vehicles presented with the details buyers need.</h2></div>
+    <p>All vehicle names, prices, mileage, years and specifications shown here are demo content. Replace them with verified inventory information before commercial use.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="filters">
+      <button class="filter active" data-filter="All">All</button>
+      <button class="filter" data-filter="Sedan">Sedan</button>
+      <button class="filter" data-filter="SUV">SUV</button>
+      <button class="filter" data-filter="Truck">Truck</button>
+      <button class="filter" data-filter="Hybrid">Hybrid</button>
+      <button class="filter" data-filter="Electric">Electric</button>
+      <button class="filter" data-filter="Pre-Owned">Pre-Owned</button>
+    </div>
+    <select id="sort">
+      <option value="featured">Featured</option>
+      <option value="low">Price: Low to High</option>
+      <option value="high">Price: High to Low</option>
+      <option value="year">Newest Year</option>
+    </select>
+  </div>
+
+  <div id="vehicleGrid" class="vehicle-grid"></div>
+</div>
+</section>
+
+<section class="services section" id="services">
+<div class="container">
+  <div class="section-head centered"><div><span class="eyebrow">AUTOMOTIVE SERVICES</span><h2>A complete vehicle-shopping experience.</h2></div></div>
+  <div class="service-grid">
+    <article><span>01</span><h3>Vehicle Listings</h3><p>Professional presentation of cars, SUVs, trucks, hybrids, EVs, and pre-owned inventory.</p></article>
+    <article><span>02</span><h3>Test Drive Requests</h3><p>Clear inquiry flow for customers who want to schedule a vehicle test drive.</p></article>
+    <article><span>03</span><h3>Trade-In Information</h3><p>Organized trade-in details such as make, model, year, mileage, trim, and condition.</p></article>
+    <article><span>04</span><h3>Buyer Guidance</h3><p>Vehicle comparison, purchase-process information, and general financing guidance.</p></article>
+  </div>
+</div>
+</section>
+
+<section class="feature" id="finance">
+  <div class="feature-copy">
+    <span class="eyebrow light">FINANCING GUIDANCE</span>
+    <h2>Understand the numbers before making a decision.</h2>
+    <p>Use the estimator below for educational planning only. Actual approvals, APRs, down payments and loan terms depend on lenders and applicant qualifications.</p>
+    <div class="calc">
+      <label>Vehicle price <input id="priceInput" type="number" value="35000" min="0"></label>
+      <label>Down payment <input id="downInput" type="number" value="5000" min="0"></label>
+      <label>Term <select id="termInput"><option value="36">36 months</option><option value="48">48 months</option><option value="60" selected>60 months</option><option value="72">72 months</option></select></label>
+      <button class="btn white" id="calcBtn" type="button">Estimate Base Payment</button>
+      <div class="payment"><small>Illustrative base payment</small><strong id="paymentValue">$500 / mo</strong><span>Before interest, taxes, fees, insurance or other charges.</span></div>
+    </div>
+  </div>
+  <div class="feature-art">
+    <div class="outline-car"><div class="owheel a"></div><div class="owheel b"></div></div>
+  </div>
+</section>
+
+<section class="section" id="tradein">
+<div class="container trade-grid">
+  <div>
+    <span class="eyebrow">TRADE-IN</span>
+    <h2>Organize the information needed for a vehicle appraisal.</h2>
+    <p>Trade-in values should be confirmed through an official inspection and appraisal process.</p>
+    <div class="chips"><span>Make</span><span>Model</span><span>Year</span><span>Mileage</span><span>Trim</span><span>Condition</span></div>
+  </div>
+  <div class="trade-card">
+    <h3>Recommended trade-in details</h3>
+    <ul>
+      <li>Vehicle make, model and year</li>
+      <li>Current mileage</li>
+      <li>Trim and drivetrain</li>
+      <li>Overall condition</li>
+      <li>Maintenance history</li>
+      <li>Title status</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<section class="section faq" id="faq">
+<div class="container">
+  <div class="section-head"><div><span class="eyebrow">FAQ</span><h2>Important automotive website information.</h2></div></div>
+  <details><summary>Are the vehicles and prices real?</summary><p>No. The vehicle names, prices, mileage, years and specifications on this demo website are sample content created for the design.</p></details>
+  <details><summary>Can this website be published on GitHub Pages?</summary><p>Yes. It is fully static and index.html is placed directly in the root of the ZIP.</p></details>
+  <details><summary>Does the payment estimator include interest?</summary><p>No. It only divides the amount after the down payment by the selected number of months. It excludes interest, taxes, fees, insurance and other charges.</p></details>
+  <details><summary>What should be verified before selling a real vehicle?</summary><p>VIN, title status, mileage, condition, history, features, price, applicable fees, financing terms and other relevant information should be verified.</p></details>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-grid">
+  <div>
+    <span class="eyebrow light">CONTACT & TEST DRIVES</span>
+    <h2>Request vehicle information or a test drive.</h2>
+    <p>Use this demo form for inventory questions, test drive requests, trade-in inquiries, or general buyer support.</p>
+  </div>
+  <form id="contactForm">
+    <input required placeholder="Name">
+    <input type="email" required placeholder="Email">
+    <select>
+      <option>Vehicle information</option>
+      <option>Request a test drive</option>
+      <option>Trade-in information</option>
+      <option>Financing guidance</option>
+      <option>General inquiry</option>
+    </select>
+    <textarea rows="5" placeholder="Tell us which vehicle or service interests you."></textarea>
+    <button class="btn white" type="submit">Send Demo Inquiry</button>
+    <small>Demo form only. Connect your official secure inquiry workflow before commercial use.</small>
+  </form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container footer-grid">
+  <div><img src="assets/logo.svg" class="footer-logo" alt="policaren Auto"><p>New and pre-owned vehicle listings, buyer assistance, test drives, trade-in information and financing guidance.</p></div>
+  <div><strong>Inventory</strong><a href="#inventory">Vehicles</a><a href="#services">Services</a><a href="#finance">Finance</a></div>
+  <div><strong>Support</strong><a href="#tradein">Trade-In</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+</div>
+<div class="container copyright">© 2026 policaren Auto · Demo automotive website</div>
+</footer>
+
+<div id="overlay"></div>
+<div id="modal" class="modal">
+  <div class="modal-card">
+    <button id="closeModal">×</button>
+    <img id="mimg" alt="">
+    <div class="modal-copy">
+      <span id="mcat" class="eyebrow"></span>
+      <h2 id="mname"></h2>
+      <strong id="mprice"></strong>
+      <div id="mspecs" class="modal-specs"></div>
+      <p id="mdesc"></p>
+      <a href="#contact" class="btn primary" id="mcontact">Request Test Drive</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
